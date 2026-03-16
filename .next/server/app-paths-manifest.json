@@ -1,0 +1,7 @@
+{
+  "/admongys/page": "app/admongys/page.js",
+  "/api/admin-auth/route": "app/api/admin-auth/route.js",
+  "/page": "app/page.js",
+  "/api/visits/route": "app/api/visits/route.js",
+  "/api/log-visit/route": "app/api/log-visit/route.js"
+}
